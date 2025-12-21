@@ -1,5 +1,3 @@
-print("start code …")
-
 # Импортируем всё из пакета (название пакета укажи своё, например rectpack или просто rectpkg)
 from rectpkg import isCorrectRect, isCollisionRect, intersectionAreaRect, intersectionAreaMultiRect, RectCorrectError
 
@@ -35,4 +33,5 @@ try:
 except RectCorrectError as e:
     print("Ошибка:", e)
 
-print("end code …")
+
+
